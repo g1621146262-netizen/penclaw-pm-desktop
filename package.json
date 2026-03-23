@@ -1,15 +1,21 @@
 {
   "name": "penclaw-pm-desktop",
-  "version": "1.0.0",
-  "description": "",
+  "version": "1.1.0",
+  "description": "Penclaw/OpenClaw PM desktop example CLI",
   "scripts": {
-    "start": "node ./bin/penclaw-pm.js"
+    "start": "node ./bin/penclaw-pm.js",
+    "test:cli": "node ./bin/penclaw-pm.js help"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/g1621146262-netizen/penclaw-pm-desktop.git"
   },
-  "keywords": [],
+  "keywords": [
+    "openclaw",
+    "penclaw",
+    "cli",
+    "pm"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
@@ -17,7 +23,7 @@
     "url": "https://github.com/g1621146262-netizen/penclaw-pm-desktop/issues"
   },
   "homepage": "https://github.com/g1621146262-netizen/penclaw-pm-desktop#readme",
-  "private": "true",
+  "private": true,
   "bin": {
     "penclaw-pm": "./bin/penclaw-pm.js"
   }
